@@ -1,0 +1,13 @@
+# Dependências principais do projeto BotoLens / módulo de emoção
+# Ambiente recomendado: Python 3.10
+
+numpy>=1.23,<2.0
+opencv-python>=4.8,<5.0
+mediapipe>=0.10.14,<0.11
+Pillow>=10.0
+protobuf>=3.20,<5.0
+timm==0.9.7
+torch>=2.1
+torchvision>=0.16
+joblib
+scikit-learn
